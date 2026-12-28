@@ -22,7 +22,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
-          options: username=djebbarbabouri&show_icons=true&theme=transparent&hide_border=true
+          options: username=djebbarbabouri&show_icons=true&theme=transparent&hide_border=true&include_all_commits=true
           path: stats/github-stats.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
