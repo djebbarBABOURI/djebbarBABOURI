@@ -30,7 +30,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
-          options: username=djebbarbabouri&layout=compact&theme=transparent&hide_border=true
+          options: username=djebbarbabouri&layout=compact&theme=transparent&hide_border=true&langs_count=10&size_weight=0.5&count_weight=0.5
           path: stats/top-languages.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
