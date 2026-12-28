@@ -1,4 +1,7 @@
 <div align="center">
+  <img src="assets/github-banner.png" width="100%" alt="Djebbar Babouri - AI & Full-Stack Development" />
+</div>
+<div align="center">
 
 # Djebbar Babouri
 
