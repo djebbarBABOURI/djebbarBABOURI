@@ -35,7 +35,7 @@ I started with **full-stack web development** before specialising in **Artificia
 At **CRIL** (Centre de Recherche en Informatique de Lens), I worked on **uncertainty and calibration in LLMs**. I have also built LLM-powered applications (RAG, MCP, Ollama) and worked on CNN models for image tasks.
 
 - Currently: **Master 2 Computer Science – Artificial Intelligence** (Université d'Artois)
-- Interests: LLMs & AI agents, RAG systems, AI agents, deep learning for vision
+- Interests: LLMs & AI agents, RAG systems, model reliability and calibration, deep learning for computer vision
 - Approach: rigorous, curious, and pragmatic. I measure results, document my work and iterate
 - Languages: French (B2), English (B1)
 
@@ -47,7 +47,7 @@ At **CRIL** (Centre de Recherche en Informatique de Lens), I worked on **uncerta
 | --- | --- |
 | **Machine Learning & Deep Learning** | Classification, regression, clustering, time series, CNNs, model training and evaluation with PyTorch, Keras and Scikit-learn |
 | **LLMs & AI agents** | RAG pipelines, MCP servers and clients, local LLMs with Ollama, embeddings and semantic search, uncertainty and calibration analysis |
-| **Full-Stack development** | React / Next.js front-ends, Node.js / Express / FastAPI / Django back-ends, RESTful APIs, authentication and business logic |
+| **Full-Stack development** | React / Next.js front-ends, Node.js / Express / FastAPI / Django back-ends, RESTful APIs, WebSockets, database integration and authentication |
 | **Delivery** | Git workflows, code reviews, Agile teams, Docker, CI/CD, testing |
 
 ---
@@ -91,6 +91,7 @@ At **CRIL** (Centre de Recherche en Informatique de Lens), I worked on **uncerta
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat&logo=bootstrap&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white)
 
 **Back-End**
 
@@ -99,6 +100,9 @@ At **CRIL** (Centre de Recherche en Informatique de Lens), I worked on **uncerta
 ![Express](https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white)
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat&logo=sqlalchemy&logoColor=white)
+![Alembic](https://img.shields.io/badge/Alembic-6B7280?style=flat)
+![WebSockets](https://img.shields.io/badge/WebSockets-010101?style=flat)
 
 **Databases**
 
@@ -117,6 +121,7 @@ At **CRIL** (Centre de Recherche en Informatique de Lens), I worked on **uncerta
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat&logo=powerbi&logoColor=black)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
+![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=flat&logo=pytest&logoColor=white)
 
 </div>
 
@@ -131,6 +136,7 @@ At **CRIL** (Centre de Recherche en Informatique de Lens), I worked on **uncerta
 | **LinguCalib-QA** | Research work on LLM uncertainty and calibration, comparing four open-source models on French and English corpora. See the research section below. | Python, LLMs, calibration metrics |  |
 | **QuizNet** | Multiplayer quiz application (client/server). C server, Python client with a Tkinter GUI, TCP communication, automatic server discovery over UDP, SQLite storage and Pthreads concurrency. | C, Python, TCP/UDP, SQLite, Pthreads | [GitHub](https://github.com/djebbarBABOURI/projet-reseau-m1-informatique-quiznet) |
 | **Rylize** | Full-stack personal expense tracker. Users record expenses, organise them in custom categories and follow monthly budgets with alerts. Statistics (breakdown by category, monthly trend, month-over-month change, end-of-month projection) are computed by **MongoDB aggregation pipelines**. A **machine-learning microservice** (Python, scikit-learn) suggests the category of an expense from its description (**88.6 % top-3 accuracy** on unseen descriptions, then adapted to each user's habits), forecasts the month's spending and flags unusual expenses. Includes server-side search, filtering and pagination, CSV export, JWT authentication, a Docker setup, a demo seed script and 78 automated tests with CI. | React, Node.js, Express, MongoDB, Mongoose, Python, FastAPI, scikit-learn, Docker, GitHub Actions | [GitHub](https://github.com/djebbarBABOURI/projet-Rylize) |
+| **ArtisPro** | Full-stack marketplace connecting clients with local artisans. Features include account management with administrative approval, multi-criteria artisan search, service requests, quotations, appointments, reviews and real-time messaging. Includes dashboards, a calendar, persistent notifications and profile management. Integrated an intelligent troubleshooting system using **TF-IDF and logistic regression** to classify repair trades and assess urgency. Evaluated on 1,400 descriptions using grouped 5-fold cross-validation, achieving **94% macro F1-score for trade classification and 97% for urgency prediction**. Also built an AI assistant with **Ollama (Qwen 2.5 3B) and MCP**, exposing tools for troubleshooting, artisan search and request management, with user confirmation before actions are submitted. | React, Vite, FastAPI, PostgreSQL, SQLAlchemy, Alembic, WebSockets, scikit-learn, Ollama, MCP | [GitHub](https://github.com/djebbarBABOURI/artisPro.git) |
 
 More projects and details are available on my **[portfolio](https://djebbar-babouri-portfolio-5kbc.vercel.app/)**.
 
